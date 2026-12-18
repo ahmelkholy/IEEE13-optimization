@@ -1,10 +1,10 @@
 # Configurations
 title:            IEEE 13 bus optimization 
-longtitle:        this is a Documentation for DStoolkit project 
+longtitle:        IEEE 13-bus optimization documentation
 author:           Ahmed M. Elkholy 
 email:            ahm_elkholy@outlook.com 
 description: >
-  this is a Documentation for DStoolkit project, this project is a collection of tools to study and analyze the distribution systems,
+  Function notes and supporting documentation for the IEEE 13-bus optimization project.
 
 version:          1.0
 gitbook_version:  3.2.3

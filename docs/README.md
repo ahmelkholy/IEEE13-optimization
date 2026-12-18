@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Jekyll Gitbook Theme
-permalink: /
+permalink: /guide/
 ---
 
 Make Jelly site have a GitBook look!
